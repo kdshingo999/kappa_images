@@ -52,20 +52,7 @@
 
 ## 3. 適用スキル
 
-> このプロジェクトで適用するスキルを選択してください。
-> スキルファイルは `~/.claude/skills/` または dotfiles リポジトリから参照。
-
-### Base（必須）
-- [x] `base/workflow.md` — 作業の進め方、process.md運用
-
-### Language
-- [x] `language/python.md` - Python開発全般
-
-### Framework
-- なし（シンプルなスクリプトプロジェクト）
-
-### Domain
-- なし
+- 個別の指定なし（`~/.claude/skills/` の共通スキルを使用）
 
 ---
 
